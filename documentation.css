@@ -1,0 +1,101 @@
+ @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+body{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    font-size: 1rem;
+    background-color: #f5f5f52b;
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+li{
+    list-style: none;
+}
+.left{
+    width:20%;
+    margin: 0;
+    position:fixed;
+    top:0;
+    left: 1px;;
+    height: 100vh;
+    border-right: 1px solid grey;
+}
+
+nav{
+
+}
+
+ #navbar header{
+    font-size: 1.5rem;
+    font-weight: 550;
+    text-align: center;
+    padding-bottom: 20px;
+ }
+
+nav li{
+    position: relative;
+    width: 100%;
+    left: 0;
+    list-style: none;
+    border-top: 1px solid #6d6969;
+    font-size: 20px ;
+    color:black;
+} 
+a{
+    color: black;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+a:hover{
+    background-color:black;
+    color:whitesmoke;
+
+}
+
+.right{
+    width: 80%;
+    margin:0 0 50px 300px;
+    padding: 1rem;
+} 
+
+.main-section header{
+    font-size:1.5rem ;
+    font-weight:550;
+    margin: 10px 20px ;
+}
+
+
+.main-section li{
+    list-style: square;
+    padding-bottom: 10px;
+}
+.main-section p{
+    padding-left: 2rem;
+}
+.bold{
+    font-size:1.2rem;
+    font-weight: 500;
+}
+
+@media (max-width: 760px){
+    
+    .left{
+        position: relative;
+        height: 40vh;
+        width: 98%;
+        overflow:scroll;
+        border:2px solid black;
+        }
+        
+    .right{
+        margin: 0 0 100px 0;
+        height: 60vh;
+        box-sizing: border-box;
+    }
+
+
+}
